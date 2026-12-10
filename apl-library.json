@@ -3,7 +3,7 @@
  "package": "garminconnect",
  "version": "1.0.0",
  "title": "مكتبة garminconnect للغة APL",
- "description": "مكتبة garminconnect للغة APL. كلمات عربية للغة APL تلف حزمة garminconnect.",
+ "description": "جلب بيانات Garmin Connect بأسماء عربية: قياسات الجسم وإضافة العُدّة للأنشطة.",
  "entry": "garminconnect_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
